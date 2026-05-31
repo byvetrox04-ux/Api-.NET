@@ -1,0 +1,133 @@
+﻿@model Api.Models.LoginViewModel
+@{
+    ViewBag.Title = "Iniciar Sesion - TechHelp";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="contenedor-auth">
+    <div class="tarjeta-auth">
+
+        <div class="auth-header">
+            <h2>TechHelp Soluciones TI</h2>
+            <p class="auth-subtitulo">Sistema de Solicitudes de Soporte</p>
+        </div>
+
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alerta alerta-error">
+                @foreach (var error in ViewData.ModelState.Values)
+                {
+                    foreach (var msg in error.Errors)
+                    {
+                        <p style="margin:0">@msg.ErrorMessage</p>
+                    }
+                }
+            </div>
+        }
+
+        <form method="post" action="/Auth/Login">
+            @Html.AntiForgeryToken()
+
+            <div class="grupo">
+                <label for="Correo">Correo institucional</label>
+                <input type="email" id="Correo" name="Correo"
+                       class="campo" placeholder="usuario@institucion.cl"
+                       value="@(Model != null ? Model.Correo : "")" required />
+            </div>
+
+            <div class="grupo">
+                <label for="Contrasena">Contrasena</label>
+                <input type="password" id="Contrasena" name="Contrasena"
+                       class="campo" placeholder="********" required />
+            </div>
+
+            <button type="submit" class="btn-principal btn-block">
+                Iniciar sesion
+            </button>
+        </form>
+
+        <div class="auth-registro-link">
+            ¿No tienes cuenta? <a href="@Url.Action("Register", "Auth")">Regístrate aquí</a>
+        </div>
+        <p class="auth-hint">
+            Credenciales de prueba: <strong>admin@techhelp.cl</strong> / <strong>Admin123</strong>
+        </p>
+
+    </div>
+</div>
+
+<style>
+    .contenedor-auth {
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .tarjeta-auth {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 24px rgba(0,0,0,.12);
+        padding: 2.5rem 2rem;
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .auth-header {
+        text-align: center;
+        margin-bottom: 1.8rem;
+    }
+
+        .auth-header h2 {
+            margin: .4rem 0 .2rem;
+            color: #1a3a5c;
+            font-size: 1.4rem;
+        }
+
+    .auth-subtitulo {
+        color: #666;
+        font-size: .9rem;
+        margin: 0;
+    }
+
+    .btn-block {
+        width: 100%;
+        margin-top: .5rem;
+    }
+
+    .alerta-error {
+        background: #fde8e8;
+        border: 1px solid #f5c2c2;
+        border-radius: 6px;
+        padding: .8rem 1rem;
+        margin-bottom: 1rem;
+        color: #c0392b;
+        font-size: .88rem;
+    }
+
+    /* ─── ESTILOS PARA EL NUEVO ENLACE ─── */
+    .auth-registro-link {
+        text-align: center;
+        font-size: .9rem;
+        color: #555;
+        margin-top: 1.2rem;
+    }
+
+        .auth-registro-link a {
+            color: #27ae60;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+            .auth-registro-link a:hover {
+                text-decoration: underline;
+            }
+    /* ─────────────────────────────────── */
+
+    .auth-hint {
+        text-align: center;
+        font-size: .8rem;
+        color: #888;
+        margin-top: 1.2rem;
+    }
+</style>

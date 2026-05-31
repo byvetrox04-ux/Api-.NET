@@ -1,0 +1,70 @@
+@model Api.Models.PerfilViewModel
+@{
+    ViewBag.Title = "Mi Perfil";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="contenedor-soporte">
+
+    @if (TempData["Exito"] != null)
+    {
+        <div class="alerta alerta-exito">@TempData["Exito"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alerta alerta-error">@TempData["Error"]</div>
+    }
+
+    <div class="tarjeta">
+        <h2>Mi Perfil</h2>
+        <p class="descripcion">Actualice sus datos personales a continuacion.</p>
+
+        @using (Html.BeginForm("Index", "Perfil", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+            @Html.HiddenFor(m => m.Id)
+
+            <div class="grupo">
+                @Html.LabelFor(m => m.NombreCompleto, "Nombre completo")
+                @Html.TextBoxFor(m => m.NombreCompleto, new { @class = "campo", maxlength = "100" })
+                @Html.ValidationMessageFor(m => m.NombreCompleto, "", new { @class = "error-campo" })
+            </div>
+
+            <div class="grupo">
+                @Html.LabelFor(m => m.NombreUsuario, "Nombre de usuario")
+                @Html.TextBoxFor(m => m.NombreUsuario, new { @class = "campo", maxlength = "50" })
+                @Html.ValidationMessageFor(m => m.NombreUsuario, "", new { @class = "error-campo" })
+            </div>
+
+            <div class="grupo">
+                @Html.LabelFor(m => m.Correo, "Correo electronico")
+                @Html.TextBoxFor(m => m.Correo, new { @class = "campo", type = "email" })
+                @Html.ValidationMessageFor(m => m.Correo, "", new { @class = "error-campo" })
+            </div>
+
+            <div class="grupo">
+                <label>Rol</label>
+                <input type="text" class="campo" value="@Model.RolNombre" disabled />
+            </div>
+
+            <div class="fila-botones">
+                <button type="submit" class="btn-principal">Guardar cambios</button>
+                @Html.ActionLink("Cambiar contrasena", "CambiarContrasena", "Perfil",
+                    null, new { @class = "btn-secundario" })
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    .fila-botones { display:flex; gap:1rem; flex-wrap:wrap; margin-top:.5rem; }
+    .alerta { padding:.8rem 1.2rem; border-radius:6px; margin-bottom:1rem; }
+    .alerta-exito { background:#d4edda; border:1px solid #c3e6cb; color:#155724; }
+    .alerta-error { background:#fde8e8; border:1px solid #f5c2c2; color:#c0392b; }
+    .error-campo { color:#e74c3c; font-size:.82rem; }
+    .campo { border:1.5px solid #ddd; border-radius:6px; padding:.6rem .9rem; font-size:1rem; width:100%; box-sizing:border-box; }
+    .campo:focus { outline:none; border-color:#1a78c2; }
+    .campo:disabled { background:#f5f5f5; color:#888; }
+    .grupo { display:flex; flex-direction:column; gap:.3rem; margin-bottom:1.2rem; }
+    .grupo label { font-weight:600; color:#333; font-size:.9rem; }
+</style>

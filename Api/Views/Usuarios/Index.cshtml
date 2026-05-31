@@ -1,0 +1,88 @@
+@model IEnumerable<Api.Models.Usuario>
+@{
+    ViewBag.Title = "Gestion de Usuarios";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="contenedor-soporte">
+
+    @if (TempData["Exito"] != null)
+    {
+        <div class="alerta alerta-exito">@TempData["Exito"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alerta alerta-error">@TempData["Error"]</div>
+    }
+
+    <div class="tarjeta">
+        <h2>Gestion de Usuarios</h2>
+        <p class="descripcion">Administre los usuarios registrados en el sistema.</p>
+
+        <table class="tabla">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                    <th>Rol</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var u in Model)
+                {
+                    <tr>
+                        <td>@u.Id</td>
+                        <td>@u.NombreCompleto</td>
+                        <td>@u.Correo</td>
+                        <td>
+                            <span class="badge badge-rol badge-@u.RolNombre.ToLower()">
+                                @u.RolNombre
+                            </span>
+                        </td>
+                        <td>
+                            @if (u.Estado)
+                            {
+                                <span class="badge badge-activo">Activo</span>
+                            }
+                            else
+                            {
+                                <span class="badge badge-inactivo">Inactivo</span>
+                            }
+                        </td>
+                        <td>
+                            @using (Html.BeginForm("CambiarEstado", "Usuarios", FormMethod.Post, new { style = "display:inline" }))
+                            {
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="id" value="@u.Id" />
+                                <input type="hidden" name="activo" value="@(!u.Estado)" />
+                                if (u.Estado)
+                                {
+                                    <button type="submit" class="btn-tabla btn-eliminar">Desactivar</button>
+                                }
+                                else
+                                {
+                                    <button type="submit" class="btn-tabla btn-resolver">Activar</button>
+                                }
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<style>
+    .alerta { padding: .8rem 1.2rem; border-radius: 6px; margin-bottom: 1rem; }
+    .alerta-exito { background: #d4edda; border: 1px solid #c3e6cb; color: #155724; }
+    .alerta-error { background: #fde8e8; border: 1px solid #f5c2c2; color: #c0392b; }
+    .badge { padding: .25rem .6rem; border-radius: 20px; font-size: .78rem; font-weight: 600; }
+    .badge-activo { background: #d4edda; color: #155724; }
+    .badge-inactivo { background: #f8d7da; color: #721c24; }
+    .badge-administrador { background: #cce5ff; color: #004085; }
+    .badge-soporte { background: #fff3cd; color: #856404; }
+    .badge-usuario { background: #e2e3e5; color: #383d41; }
+</style>

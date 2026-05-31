@@ -1,0 +1,120 @@
+﻿@{
+    ViewBag.Title = "Solicitud de Soporte TI";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="contenedor-soporte">
+
+    <div class="tarjeta">
+
+        <h2>Formulario de Solicitud de Soporte TI</h2>
+        <p class="descripcion">
+            Complete los datos solicitados. La informacion sera enviada
+            a una API RESTful para ser validada y registrada.
+        </p>
+
+        <form id="formSolicitud">
+
+            <div class="grupo">
+                <label for="nombreCompleto">Nombre completo</label>
+                <input type="text" id="nombreCompleto" required maxlength="100"
+                       value="@ViewBag.UsuarioNombre" />
+            </div>
+
+            <div class="grupo">
+                <label for="correo">Correo institucional</label>
+                <input type="email" id="correo" required
+                       value="@ViewBag.UsuarioCorreo" />
+            </div>
+
+            <div class="grupo">
+                <label for="areaSolicitante">Area solicitante</label>
+                <select id="areaSolicitante" required>
+                    <option value="">Seleccione un area</option>
+                    <option value="Administracion">Administracion</option>
+                    <option value="Biblioteca">Biblioteca</option>
+                    <option value="Direccion">Direccion</option>
+                    <option value="Docencia">Docencia</option>
+                    <option value="Laboratorio">Laboratorio</option>
+                    <option value="Otro">Otro</option>
+                </select>
+            </div>
+
+            <div class="grupo">
+                <label for="tipoProblema">Tipo de problema</label>
+                <select id="tipoProblema" required>
+                    <option value="">Seleccione un problema</option>
+                    <option value="Problema con computador">Problema con computador</option>
+                    <option value="Problema con cuenta institucional">Problema con cuenta institucional</option>
+                    <option value="Problema con impresora">Problema con impresora</option>
+                    <option value="Problema con internet">Problema con internet</option>
+                    <option value="Problema con software">Problema con software</option>
+                    <option value="Otro">Otro</option>
+                </select>
+            </div>
+
+            <div class="grupo">
+                <label for="descripcion">Descripcion del problema</label>
+                <textarea id="descripcion" required minlength="10" maxlength="500"></textarea>
+            </div>
+
+            <div class="grupo">
+                <label for="prioridad">Prioridad</label>
+                <select id="prioridad" required>
+                    <option value="">Seleccione prioridad</option>
+                    <option value="Alta">Alta</option>
+                    <option value="Baja">Baja</option>
+                    <option value="Media">Media</option>
+                </select>
+            </div>
+
+            <div class="grupo">
+                <label for="fechaSolicitud">Fecha de solicitud</label>
+                <input type="date" id="fechaSolicitud" required />
+            </div>
+
+            <button type="submit" class="btn-principal">
+                Enviar solicitud
+            </button>
+
+        </form>
+
+        <div id="mensaje" class="mensaje"></div>
+
+    </div>
+
+    <div class="tarjeta">
+
+        <h3>Historial de solicitudes</h3>
+
+        <table class="tabla">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Area</th>
+                    <th>Problema</th>
+                    <th>Descripcion</th>
+                    <th>Prioridad</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tablaSolicitudes">
+                <tr>
+                    <td colspan="8">No hay solicitudes registradas.</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</div>
+
+@section scripts {
+    <script>
+        var apiUrl = window.location.origin + '/api/solicitudes';
+        var userRol = '@Session["UsuarioRol"]';
+    </script>
+    <script src="/Scripts/solicitudes.js"></script>
+}

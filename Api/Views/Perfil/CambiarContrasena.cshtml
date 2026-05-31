@@ -1,0 +1,58 @@
+@model Api.Models.CambioContrasenaViewModel
+@{
+    ViewBag.Title = "Cambiar Contrasena";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="contenedor-soporte">
+    <div class="tarjeta">
+        <h2>Cambiar Contrasena</h2>
+        <p class="descripcion">Ingrese su contrasena actual y defina una nueva.</p>
+
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alerta alerta-error">
+                @Html.ValidationSummary(false, "Corrija los siguientes errores:")
+            </div>
+        }
+
+        @using (Html.BeginForm("CambiarContrasena", "Perfil", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+
+            <div class="grupo">
+                @Html.LabelFor(m => m.ContrasenaActual, "Contrasena actual")
+                @Html.PasswordFor(m => m.ContrasenaActual, new { @class = "campo", placeholder = "********" })
+                @Html.ValidationMessageFor(m => m.ContrasenaActual, "", new { @class = "error-campo" })
+            </div>
+
+            <div class="grupo">
+                @Html.LabelFor(m => m.NuevaContrasena, "Nueva contrasena")
+                @Html.PasswordFor(m => m.NuevaContrasena, new { @class = "campo", placeholder = "Minimo 6 caracteres" })
+                @Html.ValidationMessageFor(m => m.NuevaContrasena, "", new { @class = "error-campo" })
+            </div>
+
+            <div class="grupo">
+                @Html.LabelFor(m => m.ConfirmarContrasena, "Confirmar nueva contrasena")
+                @Html.PasswordFor(m => m.ConfirmarContrasena, new { @class = "campo", placeholder = "Repita la nueva contrasena" })
+                @Html.ValidationMessageFor(m => m.ConfirmarContrasena, "", new { @class = "error-campo" })
+            </div>
+
+            <div class="fila-botones">
+                <button type="submit" class="btn-principal">Cambiar contrasena</button>
+                @Html.ActionLink("Volver al perfil", "Index", "Perfil", null, new { @class = "btn-secundario" })
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    .fila-botones { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: .5rem; }
+    .alerta { padding: .8rem 1.2rem; border-radius: 6px; margin-bottom: 1rem; }
+    .alerta-error { background: #fde8e8; border: 1px solid #f5c2c2; color: #c0392b; }
+    .error-campo { color: #e74c3c; font-size: .82rem; }
+    .campo { border: 1.5px solid #ddd; border-radius: 6px; padding: .6rem .9rem; font-size: 1rem; width: 100%; box-sizing: border-box; }
+    .campo:focus { outline: none; border-color: #1a78c2; }
+    .grupo { display: flex; flex-direction: column; gap: .3rem; margin-bottom: 1.2rem; }
+    .grupo label { font-weight: 600; color: #333; font-size: .9rem; }
+</style>

@@ -1,0 +1,113 @@
+﻿html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body {
+    background: #f3f4f6;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1f2937;
+}
+
+/* Header principal */
+.ti-header {
+    width: 100%;
+    background: #111827;
+    border-bottom: 3px solid #2563eb;
+}
+
+/* Contenedor del menú */
+.ti-header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.ti-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+    .ti-logo:hover {
+        text-decoration: none;
+    }
+
+.ti-logo-box {
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 13px;
+    padding: 7px 9px;
+    border-radius: 6px;
+}
+
+.ti-logo-text {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* Menú */
+.ti-menu {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+    .ti-menu a {
+        color: #d1d5db;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+        .ti-menu a:hover {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+/* Contenido */
+.ti-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 24px 70px 24px;
+}
+
+/* Footer */
+.ti-footer {
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    text-align: center;
+    padding: 16px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .ti-header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .ti-menu {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .ti-main {
+        padding: 20px 14px 60px 14px;
+    }
+}

@@ -1,0 +1,335 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Desktop\\Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|c:\\users\\usuario\\desktop\\api\\api\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|c:\\users\\usuario\\desktop\\api\\api\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|c:\\users\\usuario\\desktop\\api\\api\\scripts\\solicitudes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\scripts\\solicitudes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\repositories\\solicitudsoporterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\repositories\\solicitudsoporterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\views\\solicitud\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\views\\solicitud\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\views\\perfil\\cambiarcontrasena.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\views\\perfil\\cambiarcontrasena.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\models\\actualizarestadorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\models\\actualizarestadorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\controllers\\perfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\controllers\\perfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\controllers\\solicitudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\controllers\\solicitudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\controllers\\solicitudescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\controllers\\solicitudescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\content\\solicitudes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\content\\solicitudes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|C:\\Users\\Usuario\\Desktop\\Api\\api\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4B585738-793B-4481-B93D-C4915840DA45}|Api\\Api.csproj|solutionrelative:api\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "Api\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "Api\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAwG8AAACRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T17:37:35.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "Api\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:36:46.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Api\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "Api\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAowNkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T14:58:17.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "solicitudes.js",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Scripts\\solicitudes.js",
+              "RelativeDocumentMoniker": "Api\\Scripts\\solicitudes.js",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Scripts\\solicitudes.js",
+              "RelativeToolTip": "Api\\Scripts\\solicitudes.js",
+              "ViewState": "AgIAAKkAAAAAAAAAAADwv9UAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-31T15:19:56.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Api\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Api\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T15:12:44.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Solicitud\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Api\\Views\\Solicitud\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Solicitud\\Crear.cshtml",
+              "RelativeToolTip": "Api\\Views\\Solicitud\\Crear.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAIwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T15:13:13.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SolicitudSoporteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Repositories\\SolicitudSoporteRepository.cs",
+              "RelativeDocumentMoniker": "Api\\Repositories\\SolicitudSoporteRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Repositories\\SolicitudSoporteRepository.cs",
+              "RelativeToolTip": "Api\\Repositories\\SolicitudSoporteRepository.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAASwH8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T15:18:08.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Api\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Api\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwF4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T14:58:00.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ActualizarEstadoRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Models\\ActualizarEstadoRequest.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\ActualizarEstadoRequest.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Models\\ActualizarEstadoRequest.cs",
+              "RelativeToolTip": "Api\\Models\\ActualizarEstadoRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:22:09.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PerfilController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Controllers\\PerfilController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\PerfilController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Controllers\\PerfilController.cs",
+              "RelativeToolTip": "Api\\Controllers\\PerfilController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:22:02.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SolicitudController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Controllers\\SolicitudController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\SolicitudController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Controllers\\SolicitudController.cs",
+              "RelativeToolTip": "Api\\Controllers\\SolicitudController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:22:00.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SolicitudesController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Controllers\\SolicitudesController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\SolicitudesController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Controllers\\SolicitudesController.cs",
+              "RelativeToolTip": "Api\\Controllers\\SolicitudesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:21:58.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T14:57:26.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Usuarios\\Index.cshtml",
+              "RelativeDocumentMoniker": "Api\\Views\\Usuarios\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Usuarios\\Index.cshtml",
+              "RelativeToolTip": "Api\\Views\\Usuarios\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T17:22:39.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Web.config",
+              "RelativeDocumentMoniker": "Api\\Web.config",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Web.config",
+              "RelativeToolTip": "Api\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-31T15:00:27.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CambiarContrasena.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Perfil\\CambiarContrasena.cshtml",
+              "RelativeDocumentMoniker": "Api\\Views\\Perfil\\CambiarContrasena.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Views\\Perfil\\CambiarContrasena.cshtml",
+              "RelativeToolTip": "Api\\Views\\Perfil\\CambiarContrasena.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T17:22:29.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Models\\Usuario.cs",
+              "RelativeToolTip": "Api\\Models\\Usuario.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAA2wFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T14:57:37.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "solicitudes.css",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Content\\solicitudes.css",
+              "RelativeDocumentMoniker": "Api\\Content\\solicitudes.css",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Content\\solicitudes.css",
+              "RelativeToolTip": "Api\\Content\\solicitudes.css",
+              "ViewState": "AgIAAEsBAAAAAAAAAAAkwHcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-31T15:10:09.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Site.css",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Api\\Content\\Site.css",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Api\\Api\\Content\\Site.css",
+              "RelativeToolTip": "Api\\Content\\Site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-31T15:10:08.855Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
